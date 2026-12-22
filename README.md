@@ -18,7 +18,22 @@ manage tasks, and build consistent habits.
 - 🎯 Daily Goals
 - 🌙 Dark Interface
 - 📱 Responsive Design
+## 📸 Screenshots
 
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Home
+![Home](screenshots/home.png)
+
+### Calendar
+![Calendar](screenshots/calendar.png)
+
+### Statistics
+![Statistics](screenshots/statistics.png)
+
+### Activities
+![Activities](screenshots/activities.png)
 ## 🛠️ Technologies Used
 
 - HTML5
